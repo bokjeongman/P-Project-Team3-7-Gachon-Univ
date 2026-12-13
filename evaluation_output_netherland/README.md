@@ -44,12 +44,12 @@ enhanced/
 
 ## 데이터 위치
 
-데이터(원본 tif, 오류 블록, 패치, 고도화 패치, 웹 테스트 파일)와 가중치(`.pt`)는 용량 때문에 Git에 올리지 않고 Drive(`nl/`)로 공유합니다.
+데이터(원본 tif, 오류 블록, 패치, 고도화 패치, 웹 테스트 파일)와 가중치(`.pt`)는 용량 때문에 Git에 올리지 않습니다. 아래 순서로 공개 원본부터 다시 만듭니다.
 넣는 위치와 형식은 [`data/nl/README.md`](../data/nl/README.md)를 보세요. 가중치는 `checkpoints_nl/`에 둡니다.
 
 ## 실행 순서
 
-| 순서 | 실행 | 결과 | 저장소·Drive 위치 |
+| 순서 | 실행 | 결과 | 넣는 위치 |
 |---|---|---|---|
 | 1 | `python download_ahn.py` | 원본 1km 타일 400장 | `data/nl/raw/` |
 | 2 | `python nl_inject.py` | 합성 오류 블록 16개 (분할표 `split/_ahn_split.csv` 사용) | `data/nl/errors/` |

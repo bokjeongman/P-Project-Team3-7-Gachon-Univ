@@ -6,7 +6,7 @@
 
 ## 넣는 위치
 
-받은 `nl` 폴더를 **저장소의 `data` 폴더 안에 통째로** 넣으세요.
+[만드는 순서](../../evaluation_output_netherland/README.md#실행-순서)로 만든 `nl` 폴더를 **저장소의 `data` 폴더 안에 통째로** 넣으세요.
 
 ```
 P-Project-Team3-7/        ← 각자 클론한 저장소
@@ -15,7 +15,7 @@ P-Project-Team3-7/        ← 각자 클론한 저장소
 └─ checkpoints_nl/        ← 네덜란드 가중치 *_seed42_real.pt
 ```
 
-- Colab: Drive 프로젝트 폴더의 같은 위치 (예: `MyDrive/p-project/data/nl/`)
+- Colab: 프로젝트 폴더의 같은 위치 (예: `<PROJECT_DIR>/data/nl/`)
 - ⚠️ 안의 파일을 꺼내 `data/patches/`에 풀면 **한국 데이터를 덮어씁니다.** 폴더째로 넣으세요.
 
 ## 내용

@@ -1,6 +1,6 @@
 # DEM 모델 학습 및 추론 안내
 
-`notebooks/dem_models.ipynb`는 네덜란드 AHN 5m 데이터용이다. Drive를 연결하고 `PROJECT_DIR`에 최신 `dem_pipeline.py`와 `data/nl`을 둔다. `SMOKE_TEST=False`로 학습 셀을 실행하면 실제 학습이 시작된다. 기본 64×64·고도 1채널은 제공된 패치를 사용한다. `PATCH_SIZE=128` 또는 `USE_TERRAIN_CHANNELS=True`이면 오류 블록에서 패치를 새로 생성하고 학습 데이터로만 고도 통계를 계산한다. 128 패치는 64픽셀 간격으로 만들며 세 채널의 순서는 고도·경사도·음영기복도다. 설정별 체크포인트 폴더를 분리하므로 기본 가중치를 덮어쓰지 않는다.
+`notebooks/dem_models.ipynb`는 네덜란드 AHN 5m 데이터용이다. `PROJECT_DIR`을 저장소 경로로 지정해 `dem_pipeline.py`와 `data/nl`을 읽는다. `SMOKE_TEST=False`로 학습 셀을 실행하면 실제 학습이 시작된다. 기본 64×64·고도 1채널은 제공된 패치를 사용한다. `PATCH_SIZE=128` 또는 `USE_TERRAIN_CHANNELS=True`이면 오류 블록에서 패치를 새로 생성하고 학습 데이터로만 고도 통계를 계산한다. 128 패치는 64픽셀 간격으로 만들며 세 채널의 순서는 고도·경사도·음영기복도다. 설정별 체크포인트 폴더를 분리하므로 기본 가중치를 덮어쓰지 않는다.
 
 ## 실제 전처리 데이터 계약
 

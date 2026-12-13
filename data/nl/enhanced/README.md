@@ -1,6 +1,6 @@
 # data/nl/enhanced/ — 네덜란드 고도화 패치 5세트 (Git에 올리지 않음)
 
-Drive `nl/enhanced/`의 세트 폴더를 **폴더째로** 넣습니다.
+`evaluation_output_netherland/code/nl_patches_enhanced.py`로 만든 세트 폴더를 **폴더째로** 넣습니다.
 
 ```
 data/nl/enhanced/

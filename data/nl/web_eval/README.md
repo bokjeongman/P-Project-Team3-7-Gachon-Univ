@@ -2,5 +2,5 @@
 
 split별 폴더(`training/`, `validation/`, `test/`)의 err·orig·label 파일과 목록 `blocks.csv`를 넣습니다.
 
-- 받는 곳: Drive `nl/web_eval/`
+- 만드는 코드: `evaluation_output_netherland/code/nl_to_team_format.py`
 - 쓰는 곳: 웹에서 오류 DEM을 올리고 정답과 비교

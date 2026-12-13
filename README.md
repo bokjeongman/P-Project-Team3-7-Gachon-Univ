@@ -16,7 +16,7 @@
 
 ## 재현 순서 (네덜란드 5m)
 
-데이터와 가중치(`*.pt`)는 Git에 올리지 않습니다. 공개 원본부터 아래 순서로 다시 만듭니다. 1~5단계 스크립트 안의 입력·출력 폴더는 실행 환경에 맞게 바꿉니다. 자세한 내용은 [evaluation_output_netherland/README.md](evaluation_output_netherland/README.md)에 있습니다.
+데이터는 공개 원본부터 아래 순서로 만듭니다. 1~5단계 스크립트 안의 입력·출력 폴더는 실행 환경에 맞게 바꿉니다. 자세한 내용은 [evaluation_output_netherland/README.md](evaluation_output_netherland/README.md)에 있습니다.
 
 | 단계 | 실행 | 결과 |
 |---|---|---|
@@ -27,10 +27,6 @@
 | 5. 딥러닝 학습 | `notebooks/dem_models.ipynb` (`DATASET='nl'`, `PATCH_SIZE`, `USE_TERRAIN_CHANNELS`) | 모델별 `*_seed42_real.pt` |
 | 6. 규칙 기반 | `notebooks/baseline.ipynb` (`resolution=(5.0, 5.0)`) | MSA |
 | 7. validation 평가 | `eval_nl.py --root <저장소> --ckpt <가중치 폴더> --out <결과 폴더>` | 임계값, validation 지표 |
-| 8. test 평가 | (저장소에 아직 없음) | 위 최종 결과 표 |
-
-- 2채널 학습(64 / 고도+경사도, 64 / 고도+음영기복도): (저장소에 아직 없음)
-- 네덜란드 국소 편차·적응형 임계값: (저장소에 아직 없음)
 
 ## 재현 순서 (한국 90m)
 
@@ -52,7 +48,7 @@
 | [dem_pipeline.py](dem_pipeline.py) | 딥러닝 모델 생성, 학습 및 추론 함수 |
 | [baseline_upgrade/](baseline_upgrade/) | 규칙 기반 고도화 (국소 편차, 적응형 임계값) |
 | [evaluation_output_netherland/](evaluation_output_netherland/) | 네덜란드 데이터 생성·평가 코드와 결과 |
-| [data/](data/) | 데이터를 넣는 위치와 형식 (데이터 자체는 Git에 없음) |
+| [data/](data/) | 데이터를 넣는 위치와 형식 |
 | [splits/](splits/) | 고정된 한국 도엽 분할 |
 | [web/](web/) | FastAPI 추론 서버와 React·Leaflet 웹 화면 ([실행 안내](web/README.md)) |
 | [MODEL_GUIDE.md](MODEL_GUIDE.md) | 학습 데이터 형식 및 모델 실행 안내 |
@@ -60,7 +56,7 @@
 
 ## 웹 시제품
 
-학습한 `.pt`를 로컬 웹 서버에 연결해 DEM 한 장을 분석합니다. 기본 입력은 네덜란드 AHN 5m 단일 밴드 DEM(EPSG:28992 또는 EPSG:7415)이고, 한국 90m는 별도 서버 설정으로 실행합니다. 고도 1채널과 3채널(고도·경사도·음영기복도) 체크포인트를 지원하며, MSA는 웹에 연결되어 있지 않습니다. 예측은 검토 대상 후보이며 확정된 오류가 아닙니다. 실행 방법은 [web/README.md](web/README.md)를 참고하세요.
+학습한 `.pt`를 로컬 웹 서버에 연결해 DEM 한 장을 분석합니다. 기본 입력은 네덜란드 AHN 5m 단일 밴드 DEM(EPSG:28992 또는 EPSG:7415)이고, 한국 90m는 별도 서버 설정으로 실행합니다. 고도 1채널과 3채널(고도·경사도·음영기복도) 체크포인트를 지원합니다. 예측은 검토 대상 후보이며 확정된 오류가 아닙니다. 실행 방법은 [web/README.md](web/README.md)를 참고하세요.
 
 ## 데이터 출처
 

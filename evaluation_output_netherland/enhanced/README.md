@@ -7,7 +7,7 @@
 
 ## 넣는 위치
 
-저장소와 Colab(Drive 프로젝트 폴더) 모두 `data/nl/enhanced/` 아래에 **세트 폴더째로** 넣음.
+저장소(Colab에서는 `PROJECT_DIR`)의 `data/nl/enhanced/` 아래에 **세트 폴더째로** 넣음.
 
 ```
 data/nl/
